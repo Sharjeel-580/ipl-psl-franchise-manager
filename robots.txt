@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://sharjeel-580.github.io/ipl-psl-franchise-manager/sitemap.xml
